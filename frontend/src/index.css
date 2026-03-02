@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --primary-bg: #050726;
+  --hero-bg: #0D1B3D;
+  --panel-bg: #1F3C88;
+  --accent: #D9F42E;
+  --primary-text: #FFFFFF;
+  --secondary-text: #CBD5E1;
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@theme {
+  --color-primary-bg: var(--primary-bg);
+  --color-hero-bg: var(--hero-bg);
+  --color-panel-bg: var(--panel-bg);
+  --color-accent: var(--accent);
+  --color-primary-text: var(--primary-text);
+  --color-secondary-text: var(--secondary-text);
+}
